@@ -1,0 +1,2 @@
+In the uArm release the whole "MarlinSerial" .h and .cpp is disabled.
+probably replaced by "uArmSerial" code parts, currently I don't understand the reason, and if that is the thing changing the behaviour
